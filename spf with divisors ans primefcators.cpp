@@ -15,7 +15,7 @@ void buildSPF() {
     }
 }
 
-vector<pair<int,int>> factorize(int x) {
+vector<pair<int,int>> primeFactors(int x) {
     vector<pair<int,int>> res;
     while (x > 1) {
         int p = spf[x], cnt = 0;
